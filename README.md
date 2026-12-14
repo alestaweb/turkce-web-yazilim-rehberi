@@ -869,6 +869,7 @@ Yönetim paneli demosu ve detaylı sunum için iletişim kanallarından talep ed
 
 Rehberi tamamlayan, tek konuya odaklanan yazılar:
 
+- [HTTPS'e geçtikten sonra "güvenli değil" uyarısı: karışık içerik ve 12 sık hata](docs/https-karisik-icerik-12-hata.md)
 - [Sitenizdeki görseller: boyut, biçim ve geç yükleme için 12 sık hata](docs/sitenizdeki-gorseller-12-hata.md)
 - [robots.txt ve site haritası: sık yapılan 12 hata ve doğruları](docs/robots-txt-ve-site-haritasi-12-hata.md)
 - [Search Console'da "sayfa dizine eklenmedi" uyarısı: ne anlama gelir, ne zaman düzeltmeli?](docs/search-console-sayfa-dizine-eklenmedi.md)
