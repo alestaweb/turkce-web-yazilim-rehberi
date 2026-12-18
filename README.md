@@ -869,6 +869,7 @@ Yönetim paneli demosu ve detaylı sunum için iletişim kanallarından talep ed
 
 Rehberi tamamlayan, tek konuya odaklanan yazılar:
 
+- [404 sayfası ve kırık bağlantılar: site sahipleri için 12 sık hata](docs/404-sayfasi-ve-kirik-baglantilar-12-hata.md) — doğru durum kodu, yönlendirme ve düzenli tarama
 - [HTTPS'e geçtikten sonra "güvenli değil" uyarısı: karışık içerik ve 12 sık hata](docs/https-karisik-icerik-12-hata.md)
 - [Sitenizdeki görseller: boyut, biçim ve geç yükleme için 12 sık hata](docs/sitenizdeki-gorseller-12-hata.md)
 - [robots.txt ve site haritası: sık yapılan 12 hata ve doğruları](docs/robots-txt-ve-site-haritasi-12-hata.md)
