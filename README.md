@@ -869,6 +869,7 @@ Yönetim paneli demosu ve detaylı sunum için iletişim kanallarından talep ed
 
 Rehberi tamamlayan, tek konuya odaklanan yazılar:
 
+- [Sayfa başlığı ve açıklama metni: arama sonuçlarında doğru görünmek için 12 hata](docs/sayfa-basligi-ve-aciklama-12-hata.md)
 - [Sitenizin telefondaki görünümü: kontrol listesi ve 12 sık hata](docs/mobil-gorunum-12-hata.md)
 - [404 sayfası ve kırık bağlantılar: site sahipleri için 12 sık hata](docs/404-sayfasi-ve-kirik-baglantilar-12-hata.md) — doğru durum kodu, yönlendirme ve düzenli tarama
 - [HTTPS'e geçtikten sonra "güvenli değil" uyarısı: karışık içerik ve 12 sık hata](docs/https-karisik-icerik-12-hata.md)
